@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {calculate,validateScenario} from '../docs/engine.js';
+const plan=JSON.parse(fs.readFileSync(new URL('../docs/data/plan.json',import.meta.url)));
+const t4=JSON.parse(fs.readFileSync(new URL('../docs/data/t4.json',import.meta.url)));
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,`${a} != ${b}`);
+test('Plan sin incidencias conserva costo, esfuerzo y alcance',()=>{const m=calculate(plan);close(m.cost,43278480);close(m.hh,2602.121212121212);close(m.s1hh,413.3333333333333);assert.equal(m.activities.filter(a=>a.increment===1).length,4);});
+test('Tres incidencias coinciden con la planilla, sin modificar S2–S8',()=>{const m=calculate(plan,validateScenario(t4,plan).incidents);close(m.cost,43310232);close(m.s1cost,6906312);close(m.s1hh,391.75757575757575);close(m.cost-m.s1cost,36403920);close(m.extra,16);assert.equal(m.activities.find(a=>a.issue_number===2).actual_hh,plan.activities.find(a=>a.issue_number===2).effort_hh);});
+test('Importación rechaza tarjeta trivial, repetida, otro plan y apoyo negativo',()=>{for(const incidents of [[{issue_number:1,kind:'cost25'}],[{issue_number:2,kind:'none'},{issue_number:2,kind:'extra',extra_hh:16}],[{issue_number:4,kind:'extra',extra_hh:-5}]])assert.throws(()=>validateScenario({...t4,incidents},plan));assert.throws(()=>validateScenario({...t4,plan_version:'otro'},plan));});
+test('Los cortes T4 conservan alcance y no entregan PF parciales',()=>{assert.equal(t4.cortes.at(-1).pf_aceptados_acumulados,22);assert.equal(t4.cortes.at(-1).hh_pendientes_simuladas,0);assert.ok(t4.cortes.every(r=>[0,12,17,22].includes(r.pf_aceptados_acumulados)));for(const r of t4.cortes)close(r.pf_pendientes_simulados+r.pf_aceptados_acumulados,22);});

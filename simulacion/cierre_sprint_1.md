@@ -1,26 +1,24 @@
 # Cierre simulado del sprint 1
 
-Escenario solicitado: todo se entrega a tiempo, sin aplicar las incidencias de la Tarea 4.
+Base: Tarea 3 V3, ADR-T3-001. Sustituye la simulación anterior de 17 PF al 21/12.
 
-![Burndown en horas-hombre](burndown_sprint_1.svg)
-
-| Dato | Resultado simulado |
+| Dato | Resultado |
 |---|---:|
-| Inicio | 7 de diciembre de 2026 |
-| Cierre | 21 de diciembre de 2026 |
-| Días laborables | 10 |
-| Actividades aceptadas | 3 de 3 |
-| PF funcionales | 17 |
-| PF con el 24% de calidad | 21,08 |
-| Esfuerzo planificado y simulado | 319,39 horas-hombre |
-| Costo planificado y simulado | $5.312.160 CLP |
-| Desviación de costo y esfuerzo | 0% |
-| Esfuerzo pendiente al cierre | 0 horas-hombre |
+| Ventana | 07/12/2026 a 22/12/2026 |
+| Actividades aceptadas | 4 de 4: navegación, roles, catálogo y solicitud |
+| PF funcionales aceptados | 22 |
+| Esfuerzo | 413.33 horas-hombre |
+| Capacidad disponible | 440 horas-hombre |
+| Costo | $6.874.560 CLP |
+| Desviación | 0% |
+| Velocidad | 22 PF funcionales/sprint |
 
-Se simula la aceptación de [Navegación principal](https://github.com/sgalvez/sistema-abastecimiento-dcc/issues/1), [Administración de acceso y roles](https://github.com/sgalvez/sistema-abastecimiento-dcc/issues/2) y [Catálogo de insumos](https://github.com/sgalvez/sistema-abastecimiento-dcc/issues/3). No se afirma que exista software implementado o probado.
+![Burndown de esfuerzo](burndown_sprint_1.svg)
 
-Para representar el avance diario se reparte el esfuerzo uniformemente entre los diez días laborables: 31,94 horas-hombre por día. El 8 de diciembre es feriado; los fines de semana tampoco consumen esfuerzo. Las tres actividades se aceptan al cierre, por lo que no se atribuyen PF terminados a trabajo parcial.
+![Burndown de alcance](burndown_pf_sprint_1.svg)
 
-El equipo tiene una capacidad de 400 horas-hombre en esta ventana (5 personas × 8 horas × 10 días). El esfuerzo estimado del alcance es 319,39 horas-hombre; la capacidad disponible no se suma al costo como trabajo ejecutado. El 24% de calidad ya está incluido y el 80% de productividad sigue siendo solo una observación.
+El esfuerzo se reparte uniformemente entre once días hábiles (37.58 horas-hombre/día). El alcance solo se descuenta cuando se acepta: al cierre del 22/12. La línea ideal de PF es una referencia, no aceptación parcial. Las fechas son académicas y no las marcas automáticas de GitHub. No se acredita software implementado.
 
-Los cierres de GitHub se registran el día de la operación. La fecha académica simulada es el 21/12/2026: el gráfico usa los cortes del [CSV](burndown_sprint_1.csv), no las marcas de tiempo automáticas de GitHub. El Excel entregado no se modifica.
+La velocidad de 22 PF por sprint describe este único cierre. No permite afirmar una velocidad estable para el equipo. Su equivalente de ventana es 0,25 PF funcionales/HL, distinto de los 0,33 PF ajustados/HL históricos usados para estimar. Los sprints futuros todavía no tienen velocidad observada.
+
+El 24% de calidad ya está incluido. El 80% de productividad se mantiene como observación, sin descontarlo otra vez. El escenario con incidencias de Tarea 4 se conserva separado.
