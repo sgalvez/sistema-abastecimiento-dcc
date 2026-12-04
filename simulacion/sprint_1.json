@@ -1,0 +1,148 @@
+{
+  "escenario": "Simulación sin incidencias",
+  "inicio": "2026-12-07",
+  "fin": "2026-12-21",
+  "dias_laborables": 10,
+  "horas_hombre": 319.3939393939394,
+  "costo_clp": 5312160,
+  "pf_funcionales": 17,
+  "pf_ajustados": 21.08,
+  "capacidad_equipo_hh": 400,
+  "aceptacion_simulada": "2026-12-21",
+  "issues": [
+    1,
+    2,
+    3
+  ],
+  "supuesto": "Esfuerzo uniforme en días laborables; aceptación al cierre del sprint.",
+  "cortes": [
+    {
+      "fecha": "2026-12-07",
+      "corte": "Inicio",
+      "laborable": true,
+      "hh_pendientes_plan": 319.3939393939394,
+      "hh_pendientes_simuladas": 319.3939393939394,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-07",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 287.45454545454544,
+      "hh_pendientes_simuladas": 287.45454545454544,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-08",
+      "corte": "Cierre del día",
+      "laborable": false,
+      "hh_pendientes_plan": 287.45454545454544,
+      "hh_pendientes_simuladas": 287.45454545454544,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-09",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 255.5151515151515,
+      "hh_pendientes_simuladas": 255.5151515151515,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-10",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 223.57575757575756,
+      "hh_pendientes_simuladas": 223.57575757575756,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-11",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 191.63636363636363,
+      "hh_pendientes_simuladas": 191.63636363636363,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-12",
+      "corte": "Cierre del día",
+      "laborable": false,
+      "hh_pendientes_plan": 191.63636363636363,
+      "hh_pendientes_simuladas": 191.63636363636363,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-13",
+      "corte": "Cierre del día",
+      "laborable": false,
+      "hh_pendientes_plan": 191.63636363636363,
+      "hh_pendientes_simuladas": 191.63636363636363,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-14",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 159.6969696969697,
+      "hh_pendientes_simuladas": 159.6969696969697,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-15",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 127.75757575757575,
+      "hh_pendientes_simuladas": 127.75757575757575,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-16",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 95.81818181818183,
+      "hh_pendientes_simuladas": 95.81818181818183,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-17",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 63.87878787878786,
+      "hh_pendientes_simuladas": 63.87878787878786,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-18",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 31.93939393939393,
+      "hh_pendientes_simuladas": 31.93939393939393,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-19",
+      "corte": "Cierre del día",
+      "laborable": false,
+      "hh_pendientes_plan": 31.93939393939393,
+      "hh_pendientes_simuladas": 31.93939393939393,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-20",
+      "corte": "Cierre del día",
+      "laborable": false,
+      "hh_pendientes_plan": 31.93939393939393,
+      "hh_pendientes_simuladas": 31.93939393939393,
+      "pf_aceptados_acumulados": 0
+    },
+    {
+      "fecha": "2026-12-21",
+      "corte": "Cierre del día",
+      "laborable": true,
+      "hh_pendientes_plan": 0,
+      "hh_pendientes_simuladas": 0,
+      "pf_aceptados_acumulados": 17
+    }
+  ]
+}
