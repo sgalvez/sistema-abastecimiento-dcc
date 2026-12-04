@@ -563,7 +563,9 @@
     "synchronized_with_this_plan": true
   },
   "pages": {
-    "published": false
+    "published": true,
+    "url": "https://sgalvez.github.io/sistema-abastecimiento-dcc/",
+    "verification": "HTTP 200 y datos cargados el 04/12/2026"
   },
   "task4_scope_note": "Se aplican tres incidencias a roles, catálogo y solicitud de S1 según aclaración comunicada por Sebastián. El documento original publicado conserva cuatro; la decisión se registra en ADR-T4-002."
 }
