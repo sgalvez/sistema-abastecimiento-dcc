@@ -9,6 +9,12 @@ PMO académica del proyecto ficticio del diplomado. Reúne la planificación inc
 - [Cierre sin incidencias](simulacion/cierre_sprint_1.md)
 - [Datos de Tarea 4](simulacion/tarea_4.json)
 
+## Gráficos de la Tarea 4
+
+![Kanban con 22 pendientes, 0 en curso y 4 terminados. Burndown diario del plan y la simulación, de 413,33 a 0 HH. Velocidad de S1 de 22 PF previstos y 22 aceptados.](simulacion/indicadores-t4.svg)
+
+[Ver el panel en tamaño completo](simulacion/indicadores-t4.svg) · [Consultar los cortes diarios del escenario T4](simulacion/tarea_4.json)
+
 ## Base de comparación
 
 Última Tarea 3 V3 corregida: 26 actividades, 138,5 PF funcionales y 24% adicional para estimar calidad. Cinco personas, 2.602,12 horas-hombre y $43.278.480 CLP de costo interno. Precio: $54.098.100 CLP. La T3 entregada se conserva y las mejoras se abordan en T4.
