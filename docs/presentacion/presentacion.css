@@ -82,3 +82,8 @@ td:nth-last-child(-n+2){white-space:nowrap}
   .slide figure img{max-height:107mm}.slide table{font-size:11pt}.slide footer,.slide figcaption{font-size:9pt}
   .slide .big{font-size:37pt}.slide .sources a{font-size:11pt}.table-wrap{overflow:visible}
 }
+
+.figure-selector{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.figure-selector button{border:1px solid var(--line);border-radius:4px;background:transparent;padding:7px 10px;cursor:pointer;font-size:14px}
+.figure-selector button[aria-pressed=true]{background:var(--ink);color:white}
+@media print{.figure-selector{display:none!important}.board-evidence figure[hidden]{display:none!important}}

@@ -47,3 +47,18 @@ if (document.fullscreenEnabled) {
   });
 }
 update();
+
+const figureSelector = document.querySelector('.figure-selector');
+const figureButtons = Array.from(figureSelector.querySelectorAll('button'));
+function selectFigure(id) {
+  for (const button of figureButtons) {
+    const selected = button.dataset.figure === id;
+    button.setAttribute('aria-pressed', String(selected));
+    document.getElementById(button.dataset.figure).hidden = !selected;
+  }
+}
+figureSelector.hidden = false;
+for (const button of figureButtons) {
+  button.addEventListener('click', () => selectFigure(button.dataset.figure));
+}
+selectFigure('tarjetas');
