@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "plan_version": "t3-v3-s1-solicitud",
-  "project": "Sistema de Abastecimiento de Insumos del DCC",
+  "project": "Sistema de Abastecimiento de Insumos",
   "fictional_project": true,
   "plan_status": "approved",
-  "source": "Tarea 3 V3, revisión explicada y replanificación de S1/S2",
+  "source": "Tarea 3 V2, calendario corregido y replanificación de S1/S2",
   "decision": "ADR-T3-001",
   "classification_decision": "ADR-T4-001",
   "currency": "CLP",
