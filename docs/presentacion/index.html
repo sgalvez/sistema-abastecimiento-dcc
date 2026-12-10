@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#182f49">
   <title>Sistema de Abastecimiento de Insumos · Cierre del sprint 1</title>
-  <link rel="stylesheet" href="presentacion.css?v=comite-1">
+  <link rel="stylesheet" href="presentacion.css?v=burnup-1">
   <script src="presentacion.js" defer></script>
 </head>
 <body>
@@ -108,24 +108,37 @@
   <footer>Excel · Avance. Las columnas J y K muestran el saldo pendiente del plan y de la simulación. H22 contiene las HH ejecutadas en todo el sprint.</footer>
 </section>
 
-<section class="slide" id="velocidad" data-title="Velocidad de entrega">
-  <p class="kicker">Seguimiento del sprint 1 · Velocidad</p><h2>Velocidad de entrega</h2>
-  <div class="split chart-layout">
+<section class="slide" id="velocidad" data-title="Velocidad y avance acumulado">
+  <p class="kicker">Seguimiento del sprint 1</p><h2>Velocidad y avance acumulado</h2>
+  <p class="lead">El equipo comprometió 22 PF y aceptó los 22. El avance se registró en tres fechas, al aceptar cada funcionalidad.</p>
+  <div class="split velocity-charts">
     <div>
-      <p class="lead">Se aceptaron los 22 PF funcionales comprometidos. Cada función se contabilizó en la fecha de aceptación.</p>
-      <table class="acceptance">
-        <thead><tr><th scope="col">Fecha</th><th scope="col">Funciones aceptadas</th><th scope="col">PF del día</th><th scope="col">Acumulado</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">15 dic</th><td>Navegación y roles</td><td>12</td><td>12 PF</td></tr>
-          <tr><th scope="row">17 dic</th><td>Catálogo</td><td>5</td><td>17 PF</td></tr>
-          <tr><th scope="row">22 dic</th><td>Solicitudes</td><td>5</td><td>22 PF</td></tr>
-        </tbody>
-      </table>
-      <p class="after-table">La medición cubre un sprint. La siguiente comparación estará disponible cuando cierre el segundo.</p>
+      <h3>Velocidad del sprint</h3>
+      <figure>
+        <a href="imagenes/velocidad.webp" target="_blank" rel="noopener"><img src="imagenes/velocidad.webp" alt="Dos barras de igual altura en el sprint 1: 22 PF previstos y 22 PF aceptados."></a>
+        <figcaption>22 PF previstos y 22 PF aceptados. <a href="https://github.com/users/sgalvez/projects/4/insights/3" target="_blank" rel="noopener">Ver velocidad en Insights ↗</a></figcaption>
+      </figure>
     </div>
-    <figure><a href="imagenes/velocidad.webp" target="_blank" rel="noopener"><img src="imagenes/velocidad.webp" alt="GitHub Insights muestra dos barras de 22 PF funcionales en el sprint 1, previstos y aceptados."></a><figcaption>Alcance previsto y aceptado · PF funcionales por sprint. <a href="https://github.com/users/sgalvez/projects/4/insights/3" target="_blank" rel="noopener">Ver velocidad en Insights ↗</a></figcaption></figure>
+    <div>
+      <h3>Burnup del sprint</h3>
+      <figure class="light">
+        <a href="imagenes/burnup.svg" target="_blank" rel="noopener"><img src="imagenes/burnup.svg" alt="Alcance previsto de 22 PF. El acumulado se mantiene en cero del 6 al 14 de diciembre, sube a 12 el día 15, a 17 el día 17 y a 22 el día 22."></a>
+        <figcaption>PF aceptados al cierre de cada día. <a href="imagenes/burnup.svg" target="_blank" rel="noopener">Ampliar burnup ↗</a></figcaption>
+      </figure>
+    </div>
   </div>
-  <footer>Excel · Indicadores, B81:C81. Para estimar el trabajo se usó una referencia histórica de 0,33 PF ajustados por hora laborable del equipo.</footer>
+  <details class="velocity-detail">
+    <summary>Ver las funciones aceptadas por fecha</summary>
+    <table class="acceptance">
+      <thead><tr><th scope="col">Fecha</th><th scope="col">Funciones aceptadas</th><th scope="col">PF del día</th><th scope="col">PF acumulados</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">15 dic</th><td>Navegación y roles</td><td>12</td><td>12</td></tr>
+        <tr><th scope="row">17 dic</th><td>Catálogo de insumos</td><td>5</td><td>17</td></tr>
+        <tr><th scope="row">22 dic</th><td>Registro de solicitudes</td><td>5</td><td>22</td></tr>
+      </tbody>
+    </table>
+  </details>
+  <footer>Excel · Indicadores, B81:C81, y Avance, A5:A21 y M5:M21. El 6 de diciembre es el corte inicial previo al sprint.</footer>
 </section>
 
 <section class="slide" id="cierre" data-title="Costo proyectado y próximos hitos">
