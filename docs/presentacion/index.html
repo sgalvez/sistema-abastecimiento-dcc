@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#16383d">
-  <title>Tarea 4 · Sistema de Abastecimiento de Insumos</title>
-  <link rel="stylesheet" href="presentacion.css">
+  <meta name="theme-color" content="#182f49">
+  <title>Sistema de Abastecimiento de Insumos · Cierre del sprint 1</title>
+  <link rel="stylesheet" href="presentacion.css?v=comite-1">
   <script src="presentacion.js" defer></script>
 </head>
 <body>
@@ -19,106 +19,157 @@
   </nav>
 </header>
 <main>
-<section class="slide cover" id="apertura" data-title="Apertura">
-  <p class="kicker">CC73J / Taller de Gestión de Proyectos de TI / Equipo 2</p>
-  <div class="cover-grid">
-    <div><p class="chapter">Tarea 4</p><h1>Cierre del<br> primer sprint</h1>
-      <p class="intro">Sistema de Abastecimiento de Insumos</p>
-      <p class="muted">Simulación del 7 al 22 de diciembre de 2026</p>
-    </div>
-    <aside class="cover-result"><p class="kicker">Alcance aceptado</p><strong>22<span> / 22</span></strong><p>puntos de función previstos</p><hr><p>El catálogo requirió menos trabajo. El mayor costo de accesos y el apoyo en solicitudes dejaron el sprint <b>$31.752 CLP sobre lo previsto</b>.</p></aside>
-  </div>
-  <footer>Equipo 2 · Gálvez, Garrote, Higuera y León</footer>
+<section class="slide cover" id="apertura" data-title="Informe al comité">
+  <p class="kicker">Comité de proyecto</p>
+  <h1>Sistema de Abastecimiento de Insumos</h1>
+  <p class="report-period">Cierre simulado del sprint 1 <span>7 al 22 de diciembre de 2026</span></p>
+  <p class="cover-summary">Completamos la navegación, el control de accesos, el catálogo y el registro de solicitudes. Absorbemos el sobrecosto de $31.752 CLP y mantenemos el precio ofrecido y la fecha prevista del MVP.</p>
+  <dl class="cover-metrics">
+    <div><dt>Alcance aceptado</dt><dd>22 de 22 <small>PF</small></dd></div>
+    <div><dt>Precio fijo del proyecto</dt><dd>$54.098.100 <small>CLP</small></dd></div>
+    <div><dt>Entrega prevista del MVP</dt><dd>4 feb 2027</dd></div>
+  </dl>
+  <footer>Equipo 2 · Gálvez, Garrote, Higuera y León · Taller de Gestión de Proyectos de TI · Tarea 4</footer>
 </section>
 
-<section class="slide" id="plan" data-title="Plan y oferta">
-  <p class="kicker">Preparación / Replanificación inicial</p><h2>¿Con qué plan partimos?</h2>
+<section class="slide" id="plan" data-title="Alcance, precio y calendario">
+  <p class="kicker">Plan del proyecto</p><h2>Alcance, precio y calendario</h2>
   <div class="split">
-    <div><p class="lead">Adelantamos el registro de solicitudes de S2 a S1 para trabajar sus validaciones junto con accesos y catálogo.</p>
-      <p>La V2 descuenta los feriados y considera cuatro horas el 24 y el 31 de diciembre. El primer sprint tiene <b>88 horas laborables de calendario</b>. Cinco personas aportan hasta <b>440 HH</b> ordinarias.</p>
-      <p>La oferta fija de <b>$54.098.100 CLP</b> permite al cliente conocer el precio y disponer en el MVP de solicitud, aprobación, entrega desde existencias y seguimiento.</p>
+    <div>
+      <p class="lead">El producto mínimo viable (MVP) permitirá solicitar insumos, aprobar la solicitud, entregar desde bodega y consultar su estado.</p>
+      <p><b>Calendario.</b> En la replanificación (V2) adelantamos el registro de solicitudes al primer sprint para revisar sus validaciones junto con accesos y catálogo. Descontamos los feriados y dejamos media jornada el 24 y el 31 de diciembre.</p>
+      <p><b>Capacidad.</b> El primer sprint dispone de 88 horas laborables. Con cinco personas, la capacidad ordinaria es de 440 HH (Horas-hombre).</p>
+      <p><b>Oferta.</b> El cliente conoce desde el inicio el precio de los ocho sprints. El costo estimado fue de $43.278.480 CLP y aplicamos un recargo del 25% para fijar la oferta.</p>
     </div>
-    <figure class="light"><a href="imagenes/plan.webp" target="_blank" rel="noopener"><img src="imagenes/plan.webp" alt="Ocho sprints. El primero cierra el 22 de diciembre, el MVP el 4 de febrero y el proyecto el 2 de abril."></a><figcaption>Planificación del Excel, hoja Propuesta, filas 36–43. <a href="https://github.com/users/sgalvez/projects/4/views/3" target="_blank" rel="noopener">Abrir calendario en GitHub ↗</a></figcaption></figure>
+    <figure class="light">
+      <a href="imagenes/plan.webp" target="_blank" rel="noopener"><img src="imagenes/plan.webp" alt="Calendario de ocho sprints. El sprint 1 cierra el 22 de diciembre, el MVP el 4 de febrero y el proyecto el 2 de abril."></a>
+      <figcaption>Calendario de entregas · Excel, hoja Propuesta, filas 36–43. <a href="https://github.com/users/sgalvez/projects/4/views/3" target="_blank" rel="noopener">Ver calendario en GitHub ↗</a></figcaption>
+    </figure>
   </div>
-  <footer>138,5 PF funcionales × 1,24 por calidad = 171,74 PF ajustados. A $252.000 CLP por PF ajustado, el costo base es $43.278.480. La oferta agrega un 25% sobre ese costo.</footer>
+  <footer>La estimación incluye 138,5 puntos de función (PF) y un 24% adicional por calidad. Los 171,74 PF ajustados se valoraron a $252.000 CLP por PF ajustado.</footer>
 </section>
 
-<section class="slide" id="incidencias" data-title="Incidencias">
-  <p class="kicker">Decisiones durante la ejecución / Sprint 1</p><h2>¿Qué cambió durante el sprint?</h2>
-  <p class="lead">Cuatro componentes sumaban 22 PF. Simulamos una incidencia en cada uno de los tres que requieren reglas o validaciones del negocio.</p>
-  <div class="table-wrap"><table><thead><tr><th>Componente</th><th>Decisión simulada</th><th>HH previstas → cierre</th><th>Variación de costo</th></tr></thead><tbody>
-  <tr><th>Navegación · 7 PF</th><td>Se ejecuta según el plan.</td><td>131,52 → 131,52</td><td>$0</td></tr>
-  <tr><th>Accesos y roles · 5 PF</th><td>Recargo de 25% con el mismo esfuerzo.</td><td>93,94 → 93,94</td><td>+$390.600</td></tr>
-  <tr><th>Catálogo · 5 PF</th><td>La misma función requiere 40% menos HH.</td><td>93,94 → 56,36</td><td>−$624.960</td></tr>
-  <tr><th>Solicitudes · 5 PF</th><td>8 HH de apoyo el 21 y otras 8 el 22.</td><td>93,94 → 109,94</td><td>+$266.112</td></tr>
-  </tbody><tfoot><tr><th>Total del sprint</th><td>22 PF aceptados</td><td>413,33 → 391,76</td><td>+$31.752 CLP</td></tr></tfoot></table></div>
-  <footer>Excel · Comparacion e Incidencias. Las HH (Horas-hombre) se redondean al mostrar cada fila. La asignación de 16 HH a $16.632 CLP por hora es un supuesto del equipo.</footer>
+<section class="slide" id="incidencias" data-title="Variaciones de esfuerzo y costo">
+  <p class="kicker">Ejecución del sprint 1</p><h2>Variaciones de esfuerzo y costo</h2>
+  <p class="lead">El ahorro en catálogo cubrió las horas de apoyo en solicitudes. En pesos, el recargo de accesos y ese apoyo superaron el ahorro en $31.752 CLP.</p>
+  <div class="table-wrap">
+    <table class="incident-table">
+      <thead><tr><th scope="col">Funcionalidad</th><th scope="col">Incidencia</th><th scope="col">HH previstas</th><th scope="col">HH al cierre</th><th scope="col">Variación en CLP</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Navegación · 7 PF</th><td>Según el plan.</td><td>131,52</td><td>131,52</td><td>$0</td></tr>
+        <tr><th scope="row">Accesos y roles · 5 PF</th><td>Recargo del 25% con las mismas HH.</td><td>93,94</td><td>93,94</td><td>+$390.600</td></tr>
+        <tr><th scope="row">Catálogo · 5 PF</th><td>La función requirió 40% menos esfuerzo.</td><td>93,94</td><td>56,36</td><td>−$624.960</td></tr>
+        <tr><th scope="row">Solicitudes · 5 PF</th><td>Apoyo especializado para validar el registro.</td><td>93,94</td><td>109,94</td><td>+$266.112</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total del sprint</th><td>22 PF aceptados</td><td>413,33</td><td>391,76</td><td>+$31.752</td></tr></tfoot>
+    </table>
+  </div>
+  <footer>Excel · Comparacion e Incidencias. El apoyo se estimó en dos jornadas de 8 HH a $16.632 CLP por hora. Los totales se calculan antes de redondear cada fila.</footer>
 </section>
 
-<section class="slide" id="kanban" data-title="Kanban">
-  <p class="kicker">Trabajo, prueba y seguimiento / Kanban</p><h2>¿Qué quedó terminado?</h2>
-  <div class="split chart-layout"><div><div class="big">4 <small>de 4</small></div><p class="lead">Cerramos todos los componentes comprometidos para S1.</p>
-    <ul><li>15 dic · Navegación y accesos y roles.</li><li>17 dic · Catálogo de insumos.</li><li>22 dic · Registro de solicitudes.</li></ul>
-    <p>En el proyecto quedan <b>22 componentes pendientes</b>, todos de S2 a S8. Ninguno quedó en curso al cierre.</p><a class="action" href="../#kanban" target="_blank" rel="noopener">Explorar las tarjetas en la PMO ↗</a></div>
+<section class="slide" id="kanban" data-title="Estado de las funcionalidades">
+  <p class="kicker">Seguimiento del sprint 1 · Kanban</p><h2>Estado de las funcionalidades</h2>
+  <div class="split chart-layout">
+    <div>
+      <p class="lead">El sprint cerró con cuatro funciones terminadas y ningún trabajo en curso.</p>
+      <ul class="milestones">
+        <li><b>15 dic</b><span>Navegación del sistema y administración de accesos y roles.</span></li>
+        <li><b>17 dic</b><span>Catálogo de insumos.</span></li>
+        <li><b>22 dic</b><span>Registro de solicitudes.</span></li>
+      </ul>
+      <p>Los 22 componentes pendientes ya estaban asignados a los sprints 2 a 8. No hubo que trasladar trabajo del primer sprint.</p>
+      <a class="action" href="../#kanban" target="_blank" rel="noopener">Ver tarjetas en la PMO ↗</a>
+    </div>
     <div class="board-evidence">
-      <div class="figure-selector" hidden aria-label="Imagen del Kanban">
+      <div class="figure-selector" hidden role="group" aria-label="Imagen del Kanban">
         <button type="button" data-figure="tarjetas" aria-controls="tarjetas" aria-pressed="true">Tablero de la PMO</button>
         <button type="button" data-figure="estados" aria-controls="estados" aria-pressed="false">Gráfico de Insights</button>
       </div>
-      <figure id="tarjetas" class="light"><a href="imagenes/tablero.webp" target="_blank" rel="noopener"><img src="imagenes/tablero.webp" alt="Extracto del tablero de la PMO. Los encabezados muestran 22 pendientes, cero en curso y cuatro terminados."></a><figcaption>PMO · Primeras tarjetas de cada columna. <a href="https://github.com/users/sgalvez/projects/4/insights/1" target="_blank" rel="noopener">Abrir Kanban en Insights ↗</a></figcaption></figure>
-      <figure id="estados"><a href="imagenes/kanban.webp" target="_blank" rel="noopener"><img src="imagenes/kanban.webp" alt="Captura real de GitHub Insights con 22 actividades Todo y 4 Done. El estado en curso tiene cero."></a><figcaption>GitHub Insights · Componentes con sprint asignado. <a href="https://github.com/users/sgalvez/projects/4/insights/1" target="_blank" rel="noopener">Abrir Kanban ↗</a></figcaption></figure></div>
-  </div><footer>Excel · Indicadores. Los 26 componentes son unidades de trabajo. Los PF miden el tamaño funcional que se acepta.</footer>
+      <figure id="tarjetas" class="light"><a href="imagenes/tablero.webp" target="_blank" rel="noopener"><img src="imagenes/tablero.webp" alt="Tablero de la PMO con 22 componentes pendientes, cero en curso y cuatro terminados."></a><figcaption>Tarjetas al cierre del 22 de diciembre. <a href="https://github.com/users/sgalvez/projects/4/insights/1" target="_blank" rel="noopener">Ver Kanban en Insights ↗</a></figcaption></figure>
+      <figure id="estados"><a href="imagenes/kanban.webp" target="_blank" rel="noopener"><img src="imagenes/kanban.webp" alt="GitHub Insights muestra 22 actividades pendientes y cuatro terminadas."></a><figcaption>Componentes con sprint asignado. <a href="https://github.com/users/sgalvez/projects/4/insights/1" target="_blank" rel="noopener">Ver Kanban en Insights ↗</a></figcaption></figure>
+    </div>
+  </div>
+  <footer>Excel · Indicadores. El tablero cubre los 26 componentes del proyecto.</footer>
 </section>
 
-<section class="slide" id="burndown" data-title="Burndown">
-  <p class="kicker">Trabajo, prueba y seguimiento / Burndown</p><h2>¿Cuánto trabajo quedaba?</h2>
-  <div class="split chart-layout"><div><div class="big">413,33 <small>→ 0 HH</small></div>
-    <p class="lead">El 6 de diciembre fijamos el saldo inicial. Cada punto muestra las HH pendientes al final de esa fecha.</p>
-    <p><b>17 dic.</b> Reestimamos catálogo y descontamos 37,58 HH. <b>21 dic.</b> Sumamos 16 HH de apoyo y ejecutamos 20,88 HH. Ese día el saldo pasó de 25,76 a 20,88 HH.</p>
-    <p><b>¿Dónde están las 391,76 HH?</b> En la suma del trabajo diario. Son 375,76 HH del equipo más 16 HH de apoyo. El último punto del gráfico marca lo que quedaba por hacer.</p></div>
-    <figure><a href="imagenes/burndown.webp" target="_blank" rel="noopener"><img src="imagenes/burndown.webp" alt="Captura de GitHub Insights. Las dos curvas de HH pendientes parten en 413,33 el 6 de diciembre y llegan a cero el 22."></a><figcaption>GitHub Insights · 17 cortes del plan y la simulación. <a href="https://github.com/users/sgalvez/projects/4/insights/2" target="_blank" rel="noopener">Abrir burndown ↗</a></figcaption></figure>
-  </div><footer>Excel · Avance, J5:K21 para el saldo diario y H22 para el esfuerzo acumulado. La PMO permite alternar entre HH y PF pendientes.</footer>
+<section class="slide" id="burndown" data-title="Trabajo pendiente del sprint">
+  <p class="kicker">Seguimiento del sprint 1 · Burndown</p><h2>Trabajo pendiente del sprint</h2>
+  <div class="split chart-layout">
+    <div>
+      <p class="lead">Al inicio quedaban 413,33 HH por ejecutar. Al cierre del 22 de diciembre, el saldo era cero.</p>
+      <ul class="milestones">
+        <li><b>17 dic</b><span>La revisión del catálogo redujo el trabajo pendiente en 37,58 HH.</span></li>
+        <li><b>21 dic</b><span>Incorporamos 16 HH de apoyo y ejecutamos 20,88 HH ese día. El saldo bajó de 25,76 a 20,88 HH.</span></li>
+      </ul>
+      <p><b>Se ejecutaron 391,76 HH.</b> El equipo aportó 375,76 HH y el especialista, 16 HH. Esta cifra corresponde a la suma de los partes diarios.</p>
+    </div>
+    <figure><a href="imagenes/burndown.webp" target="_blank" rel="noopener"><img src="imagenes/burndown.webp" alt="Las curvas de HH pendientes del plan y la simulación parten en 413,33 el 6 de diciembre y llegan a cero el 22."></a><figcaption>HH pendientes al final de cada día · 17 cortes. <a href="https://github.com/users/sgalvez/projects/4/insights/2" target="_blank" rel="noopener">Ver burndown en Insights ↗</a></figcaption></figure>
+  </div>
+  <footer>Excel · Avance. Las columnas J y K muestran el saldo pendiente del plan y de la simulación. H22 contiene las HH ejecutadas en todo el sprint.</footer>
 </section>
 
-<section class="slide" id="velocidad" data-title="Velocidad">
-  <p class="kicker">Trabajo, prueba y seguimiento / Velocidad</p><h2>¿Cuánto alcance se aceptó?</h2>
-  <div class="split chart-layout"><div><div class="big">22 <small>PF / sprint</small></div><p class="lead">Previmos 22 PF funcionales para S1 y aceptamos los 22.</p>
-    <ol class="steps"><li><b>12 PF</b><span>15 dic · Navegación (7) y roles (5).</span></li><li><b>17 PF</b><span>17 dic · Se agregan los 5 de catálogo.</span></li><li><b>22 PF</b><span>22 dic · Se agregan los 5 de solicitudes.</span></li></ol>
-    <p>Las barras tienen la misma altura porque se cumplió el alcance. Con un solo sprint todavía no podemos establecer una tendencia.</p></div>
-    <figure><a href="imagenes/velocidad.webp" target="_blank" rel="noopener"><img src="imagenes/velocidad.webp" alt="Captura de GitHub Insights con dos barras del sprint 1, de 22 PF previstos y 22 PF aceptados."></a><figcaption>GitHub Insights · PF funcionales por sprint. <a href="https://github.com/users/sgalvez/projects/4/insights/3" target="_blank" rel="noopener">Abrir velocidad ↗</a></figcaption></figure>
-  </div><footer>Excel · Indicadores, B81:C81. La referencia histórica para estimar el proyecto fue 0,33 PF ajustados por hora laborable del equipo.</footer>
+<section class="slide" id="velocidad" data-title="Velocidad de entrega">
+  <p class="kicker">Seguimiento del sprint 1 · Velocidad</p><h2>Velocidad de entrega</h2>
+  <div class="split chart-layout">
+    <div>
+      <p class="lead">Se aceptaron los 22 PF funcionales comprometidos. Cada función se contabilizó en la fecha de aceptación.</p>
+      <table class="acceptance">
+        <thead><tr><th scope="col">Fecha</th><th scope="col">Funciones aceptadas</th><th scope="col">PF del día</th><th scope="col">Acumulado</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">15 dic</th><td>Navegación y roles</td><td>12</td><td>12 PF</td></tr>
+          <tr><th scope="row">17 dic</th><td>Catálogo</td><td>5</td><td>17 PF</td></tr>
+          <tr><th scope="row">22 dic</th><td>Solicitudes</td><td>5</td><td>22 PF</td></tr>
+        </tbody>
+      </table>
+      <p class="after-table">La medición cubre un sprint. La siguiente comparación estará disponible cuando cierre el segundo.</p>
+    </div>
+    <figure><a href="imagenes/velocidad.webp" target="_blank" rel="noopener"><img src="imagenes/velocidad.webp" alt="GitHub Insights muestra dos barras de 22 PF funcionales en el sprint 1, previstos y aceptados."></a><figcaption>Alcance previsto y aceptado · PF funcionales por sprint. <a href="https://github.com/users/sgalvez/projects/4/insights/3" target="_blank" rel="noopener">Ver velocidad en Insights ↗</a></figcaption></figure>
+  </div>
+  <footer>Excel · Indicadores, B81:C81. Para estimar el trabajo se usó una referencia histórica de 0,33 PF ajustados por hora laborable del equipo.</footer>
 </section>
 
-<section class="slide" id="cierre" data-title="Comité de cierre">
-  <p class="kicker">Comité de cierre / Acuerdo del equipo</p><h2>Menos horas, un costo mayor</h2>
-  <div class="split close"><div><p class="lead">La reducción de catálogo compensó las horas adicionales en solicitudes. En pesos, el recargo de accesos y el refuerzo superaron el ahorro.</p>
-    <p><b>Decisión.</b> Absorbemos los $31.752 CLP y mantenemos el precio fijo. Ningún componente de S1 pasa a S2. El siguiente sprint aborda asignación, aprobación y aviso.</p>
-    <p><b>Hitos.</b> Mantenemos el MVP previsto para el 4 de febrero de 2027 y el fin del proyecto para el 2 de abril. Al cierre de S1, el MVP sigue programado para S4.</p></div>
-    <div class="table-wrap"><table><thead><tr><th>Concepto</th><th>Plan inicial</th><th>Al cierre de S1</th></tr></thead><tbody>
-      <tr><th>Costo S1</th><td>$6.874.560</td><td>$6.906.312</td></tr>
-      <tr><th>Costo por ejecutar</th><td>$36.403.920</td><td>$36.403.920</td></tr>
-      <tr><th>Costo del proyecto</th><td>$43.278.480</td><td>$43.310.232</td></tr>
-      <tr><th>Esfuerzo total</th><td>2.602,12 HH</td><td>2.580,55 HH</td></tr>
-      <tr><th>Precio fijo</th><td>$54.098.100</td><td>$54.098.100</td></tr>
-      <tr><th>Precio menos costo</th><td>$10.819.620</td><td>$10.787.868</td></tr>
-    </tbody></table></div></div>
-  <footer>Excel · Comparacion, filas 5–17. Importes en CLP. El costo proyectado suma lo incurrido en S1 y el presupuesto de S2 a S8.</footer>
+<section class="slide" id="cierre" data-title="Costo proyectado y próximos hitos">
+  <p class="kicker">Comité de cierre</p><h2>Costo proyectado y próximos hitos</h2>
+  <div class="split close">
+    <div>
+      <p class="lead">El costo proyectado sube a $43.310.232 CLP. Como proveedor, absorbemos la diferencia de $31.752 CLP dentro del precio ofrecido.</p>
+      <p><b>Próximo sprint.</b> El equipo abordará la asignación de solicitudes, la aprobación o rechazo y el aviso al aprobador.</p>
+      <p><b>Próxima entrega al cliente.</b> Se mantiene el MVP para el 4 de febrero de 2027 y el término del proyecto para el 2 de abril de 2027.</p>
+    </div>
+    <div class="table-wrap"><table class="finance">
+      <thead><tr><th scope="col">Concepto</th><th scope="col">Plan inicial (V2)</th><th scope="col">Al cierre de S1</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Costo del sprint 1</th><td>$6.874.560</td><td>$6.906.312</td></tr>
+        <tr><th scope="row">Costo pendiente (S2–S8)</th><td>$36.403.920</td><td>$36.403.920</td></tr>
+        <tr class="subtotal"><th scope="row">Costo total del proyecto</th><td>$43.278.480</td><td>$43.310.232</td></tr>
+        <tr><th scope="row">Esfuerzo total</th><td>2.602,12 HH</td><td>2.580,55 HH</td></tr>
+        <tr><th scope="row">Precio fijo al cliente</th><td>$54.098.100</td><td>$54.098.100</td></tr>
+        <tr><th scope="row">Precio menos costo</th><td>$10.819.620</td><td>$10.787.868</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <footer>Excel · Comparacion, filas 5–17. Importes en pesos chilenos. El costo proyectado comprende el costo de S1 y la estimación de los siete sprints pendientes.</footer>
 </section>
 
-<section class="slide" id="preguntas" data-title="Preguntas y respaldo">
-  <p class="kicker">Comité de cierre / Preguntas de los revisores</p><h2>Preguntas y respaldo</h2>
-  <div class="split"><div class="qa"><h3>¿Por qué tres incidencias?</h3><p>El enunciado y el cuaderno plantean cuatro, incluidos dos recargos. El equipo registró una aclaración y aplicó tres incidencias a los tres componentes no triviales de S1. Navegación siguió el plan.</p>
-    <h3>¿Por qué pedir apoyo si quedaban horas?</h3><p>Quedaban 64,24 HH ordinarias. El supuesto del equipo fue que las validaciones finales necesitaban una especialidad concreta los días 21 y 22.</p>
-    <h3>¿Qué significa “aceptado” en este caso?</h3><p>La hoja Avance registra en qué fecha se da por terminada cada función en la simulación. Las cifras respaldan el ejercicio académico.</p></div>
-    <aside class="sources"><h3>Para mostrar en la reunión</h3>
-     <a href="https://docs.google.com/spreadsheets/d/1aHiqtoIeZ1E83VUgyrqPbhDvXCrvV_rA/edit" target="_blank" rel="noopener">Excel del equipo <span>↗</span></a>
-     <a href="../#indicadores" target="_blank" rel="noopener">PMO · cortes e indicadores <span>↗</span></a>
-     <a href="https://github.com/users/sgalvez/projects/4" target="_blank" rel="noopener">Tablero de GitHub Projects <span>↗</span></a>
-     <a href="https://www.u-cursos.cl/ingenieria/2026/2/CC73J/1/material_docente/o/11358937" target="_blank" rel="noopener">Órbita y cuaderno de la mesa <span>↗</span></a>
-     <a href="https://www.u-cursos.cl/ingenieria/2026/2/CC73J/1/tareas/detalle?id=956481" target="_blank" rel="noopener">Enunciado y entrega en U-Cursos <span>↗</span></a>
-    </aside></div>
-  <footer>En el Excel, Comparacion resume la decisión, Incidencias explica los cambios y Avance permite reconstruir cada corte. Los materiales del curso conservan sus permisos de acceso.</footer>
+<section class="slide" id="preguntas" data-title="Supuestos y respaldo">
+  <p class="kicker">Anexo para consultas</p><h2>Supuestos y respaldo del cierre</h2>
+  <div class="split">
+    <div class="qa">
+      <h3>Incidencias incluidas</h3><p>El enunciado considera cuatro incidencias, con dos recargos. A partir de la aclaración registrada por el equipo, la simulación aplica tres incidencias distribuidas entre accesos, catálogo y solicitudes. Navegación siguió el plan.</p>
+      <h3>Apoyo especializado</h3><p>Al equipo le quedaban 64,24 HH ordinarias. Para el ejercicio se asumió que las validaciones de solicitudes requerían un especialista el 21 y el 22 de diciembre.</p>
+      <h3>Criterio de aceptación</h3><p>La hoja Avance registra la fecha en que se dio por terminada cada función en la simulación. Esa fecha determina cuándo se suman sus PF a la velocidad del sprint.</p>
+    </div>
+    <aside class="sources"><h3>Documentación del proyecto</h3>
+      <a href="https://docs.google.com/spreadsheets/d/1aHiqtoIeZ1E83VUgyrqPbhDvXCrvV_rA/edit" target="_blank" rel="noopener">Excel del equipo <span>↗</span></a>
+      <a href="../#indicadores" target="_blank" rel="noopener">PMO e indicadores <span>↗</span></a>
+      <a href="https://github.com/users/sgalvez/projects/4" target="_blank" rel="noopener">Tablero de GitHub Projects <span>↗</span></a>
+      <a href="https://www.u-cursos.cl/ingenieria/2026/2/CC73J/1/material_docente/o/11358937" target="_blank" rel="noopener">Órbita y cuaderno de la mesa <span>↗</span></a>
+      <a href="https://www.u-cursos.cl/ingenieria/2026/2/CC73J/1/tareas/detalle?id=956481" target="_blank" rel="noopener">Enunciado y entrega en U-Cursos <span>↗</span></a>
+    </aside>
+  </div>
+  <footer>CC73J · Equipo 2 · Tarea 4</footer>
 </section>
 </main>
 <p id="posicion" class="sr" role="status" aria-live="polite"></p>
-</body></html>
+</body>
+</html>
